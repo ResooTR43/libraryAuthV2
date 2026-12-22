@@ -1,0 +1,112 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ===============================
+   HTML & BODY
+================================ */
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+  /* LOGIN EKRANI SCROLL KESİN KAPALI */
+  overflow: hidden;
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans",
+    "Helvetica Neue", sans-serif;
+}
+
+/* ===============================
+   ROOT (VITE / REACT)
+================================ */
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* ===============================
+   LOGIN PAGE
+================================ */
+
+.login-wrapper {
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+.login-card {
+  width: 360px;
+}
+
+.login-card .card {
+  border-radius: 12px;
+}
+
+.login-logo {
+  display: block;
+  margin: 0 auto;
+  max-height: 120px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* ===============================
+   BOOTSTRAP FIXES
+================================ */
+
+/* img inline boşluğunu kaldır */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* card içindeki gizli overflow engelle */
+.card {
+  overflow: hidden;
+}
+
+/* ===============================
+   FORMS
+================================ */
+
+.form-control {
+  border-radius: 8px;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+/* ===============================
+   TABLES (ileride lazım olacak)
+================================ */
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+/* ===============================
+   UTILITIES
+================================ */
+
+.text-center {
+  text-align: center;
+}
